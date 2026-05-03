@@ -1,0 +1,18 @@
+{
+    "Lang": "en",
+    "Transfer": {
+        "Threshold": 25000000,
+        "LowFee": 6500,
+        "HighFee": 15000
+    },
+    "Methods": [
+        "RTO (real-time)",
+        "SKN",
+        "RTGS",
+        "BI FAST"
+    ],
+    "Confirmation": {
+        "En": "yes",
+        "Id": "ya"
+    }
+}
